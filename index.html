@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOVE CALCULATOR</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0%;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            height: 200px;
+            background: url("lovecalci.jpg")center/cover no-repeat;
+            backdrop-filter: blur(6px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: aliceblue;
+            text-shadow: 1px 1px 4px black;
+        }
+        input{
+            padding: 10px;
+            margin: 5px;
+            width: 200px;
+            border-radius: 5px;
+            border: none;
+        }
+        button{
+            padding: 10px 20px ;
+            background-color: aquamarine;
+            width: 200px;
+            border-radius: 5px;
+            border: none;
+        }
+        #result{
+            font: 125px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>LOVE CALCULATOR</h1>
+    <input id="name1" placeholder="Enter your name">
+    <input id="name2" placeholder="Enter your partner's name">
+    <button onclick="calculatelove()">Calculate</button>
+    <div id="result"></div>
+    <script>
+        function calculatelove(){
+            let n1=document.getElementById("name1").value;
+            let n2=document.getElementById("name2").value;
+            if(n1=="" || n2=="")return;
+
+            let love=Math.floor(Math.random() *100) + 1;
+            document.getElementById("result").innerHTML=n1+"🐵"+n2+"="+love+"% love";
+        }
+    </script> 
+</body>
+</html>
+    
